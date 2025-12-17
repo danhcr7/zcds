@@ -1,0 +1,127 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+    
+    * {
+        box-sizing: border-box;
+        font-family: "Google Sans", sans-serif;
+    }
+    html, body {
+        height: 100%;
+        margin: 0;
+    }
+    .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        width: 100%;
+        /* border: 3px solid red; */
+    }
+    .item {
+        display: flex;
+        flex-direction: column;
+        border: 3px solid rgb(85, 0, 255);
+        width: 400px;
+        height: 80%;
+    }
+    .header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex: 3 1 0;
+        /* border: 1px solid red; */
+        background-color: aqua;
+    }
+    .btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex: 2 1 0;
+        background-color: rgb(0, 255, 60);
+        /* border: 1px solid red; */
+    }
+    .content {
+        flex: 5 1 0;
+        /* background-color: rgb(255, 208, 0); */
+        /* border: 1px solid red; */
+    }
+    .header-item {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* border: 1px solid blue; */
+        width: 90%;
+    }
+    .btn-item {
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+        align-items: center;
+        /* border: 2px solid rgb(0, 255, 217); */
+        width: 95%;
+        height: 90%;
+    }
+    .btn_xoa, .btn_send, .btn_get, .btn_clearall, .btn_color {
+        /* margin: 0 40px; */
+        font-size: 11px;
+        font-weight: 700;
+        width: 70px;
+        height: 29px;
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+    .content {
+        display: flex;
+        flex-direction: column;
+        background-color: aquamarine;
+        /* margin-top: 15px; */
+    }
+    .section-content {
+        background-color: bisque;
+        margin: 7px;
+        flex: 1 1 0;
+        border: 1px solid red;
+    }
+    .popup {
+        display: none;
+        flex-direction: column;
+        border: 3px solid red;
+        width: 600px;
+        height: 300px;
+    }
+    .popup-header {
+        font-size: 30px;
+        color: red;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex: 3 1 0;
+        background-color: aquamarine;
+    }
+    .popup-content {
+        font-size: 30px;
+        gap: 15px;
+        flex-direction: column;
+        color: rgb(34, 0, 255);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex: 7 1 0;
+        background-color: rgb(142, 243, 147);
+    }
+    .hide {
+        display: none;
+    }
+    .show {
+        display: flex;
+    }
+    .mausacvien {
+        color: red;
+    }
+    .container {
+        background-image: url(anh-bau-troi-dem.jpg);
+    }
+    .vien {
+        border: 2px solid red;
+    }
+    
